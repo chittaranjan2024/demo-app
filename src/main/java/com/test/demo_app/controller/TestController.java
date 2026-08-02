@@ -15,4 +15,9 @@ public class TestController {
     public String test1() {
         return "Welcome to the test page";
     }
+
+    @RequestMapping("/app")
+    public String test2() {
+        return "Welcome to the test page";
+    }
 }
