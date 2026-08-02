@@ -10,4 +10,9 @@ public class TestController {
     public String test() {
         return "Hello World";
     }
+
+    @RequestMapping("/test")
+    public String test1() {
+        return "Welcome to the test page";
+    }
 }
